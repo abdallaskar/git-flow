@@ -2,6 +2,7 @@
   'use strict';
 
   var SESSION_KEY = 'flip7_auth_session';
+  var USERS_KEY = 'flip7_registered_users';
   var LOGIN_DELAY_MS = 400;
   var REDIRECT_DELAY_MS = 850;
 
@@ -119,11 +120,28 @@
     return '';
   }
 
+  function getRegisteredUsers() {
+    try {
+      var raw = window.localStorage.getItem(USERS_KEY);
+      if (!raw) return [];
+      var parsed = JSON.parse(raw);
+      return Array.isArray(parsed) ? parsed : [];
+    } catch (_err) {
+      return [];
+    }
+  }
+
   function authenticate(username, password) {
     var normalized = username.trim().toLowerCase();
-    for (var i = 0; i < DEMO_ACCOUNTS.length; i += 1) {
-      var account = DEMO_ACCOUNTS[i];
-      if (account.username.toLowerCase() === normalized && account.password === password) {
+    var allAccounts = DEMO_ACCOUNTS.concat(getRegisteredUsers());
+    for (var i = 0; i < allAccounts.length; i += 1) {
+      var account = allAccounts[i];
+      if (
+        account &&
+        typeof account.username === 'string' &&
+        account.username.toLowerCase() === normalized &&
+        account.password === password
+      ) {
         return account;
       }
     }
