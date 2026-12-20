@@ -1,0 +1,166 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Flip7 — Player Login</title>
+  <link rel="stylesheet" href="../css/style.css">
+  <script src="../js/main.js" defer></script>
+</head>
+<body data-page="login">
+  <div id="confettiLayer" class="confetti-layer" aria-hidden="true"></div>
+
+  <main class="page-shell">
+    <!-- 3-Layer Flip7 Logo Header -->
+    <header class="flip7-header" aria-label="Flip7 Card Game">
+      <div class="logo-stage">
+        <div class="fan-cards" aria-hidden="true">
+          <div class="fan-card fan-card--1">3</div>
+          <div class="fan-card fan-card--2">5</div>
+          <div class="fan-card fan-card--3">7</div>
+          <div class="fan-card fan-card--4">9</div>
+          <div class="fan-card fan-card--5">12</div>
+        </div>
+        <div class="logo-lockup">
+          <div class="logo-plate">
+            <span class="logo-flip">FLIP</span>
+            <span class="logo-seven">7</span>
+          </div>
+        </div>
+      </div>
+      <div class="ribbon-banner">
+        <span class="ribbon-text">Player Login</span>
+      </div>
+    </header>
+
+    <!-- Login Card -->
+    <section id="loginCard" class="game-card" aria-labelledby="loginHeading">
+      <div class="section-title">
+        <div class="section-title__icon" aria-hidden="true">🃏</div>
+        <div>
+          <h1 id="loginHeading" class="section-title__text">Deal Yourself In</h1>
+          <p class="section-title__sub">Sign in with your player credentials to enter the lobby.</p>
+        </div>
+      </div>
+
+      <!-- BOOM Error / Success Banner -->
+      <div id="formAlert" class="form-alert" role="alert" aria-live="assertive" hidden>
+        <div id="formAlertIcon" class="form-alert__icon" aria-hidden="true">💥</div>
+        <span id="formAlertMessage"></span>
+      </div>
+
+      <form id="loginForm" class="login-form" novalidate>
+        <!-- Username -->
+        <div id="usernameField" class="form-field">
+          <label class="field-label" for="username">Username</label>
+          <div class="input-wrapper">
+            <span class="input-leading-icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round">
+                <path d="M20 21v-2a4 4 0 0 0-4-4H8a4 4 0 0 0-4 4v2"></path>
+                <circle cx="12" cy="7" r="4"></circle>
+              </svg>
+            </span>
+            <input
+              id="username"
+              name="username"
+              type="text"
+              class="text-input"
+              placeholder="e.g. test"
+              autocomplete="username"
+              spellcheck="false"
+              autocapitalize="none"
+              aria-describedby="usernameError"
+              aria-invalid="false"
+              required
+            >
+          </div>
+          <span id="usernameError" class="field-error" aria-live="polite"></span>
+        </div>
+
+        <!-- Password -->
+        <div id="passwordField" class="form-field">
+          <label class="field-label" for="password">Password</label>
+          <div class="input-wrapper">
+            <span class="input-leading-icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round">
+                <rect x="3" y="11" width="18" height="11" rx="3" ry="3"></rect>
+                <path d="M7 11V7a5 5 0 0 1 10 0v4"></path>
+              </svg>
+            </span>
+            <input
+              id="password"
+              name="password"
+              type="password"
+              class="text-input text-input--password"
+              placeholder="Enter your password"
+              autocomplete="current-password"
+              aria-describedby="passwordError"
+              aria-invalid="false"
+              required
+            >
+            <button
+              id="togglePassword"
+              type="button"
+              class="password-toggle"
+              aria-label="Show password"
+              aria-pressed="false"
+              aria-controls="password"
+            >
+              <svg id="eyeIconShow" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <path d="M1 12s4-7 11-7 11 7 11 7-4 7-11 7-11-7-11-7z"></path>
+                <circle cx="12" cy="12" r="3"></circle>
+              </svg>
+              <svg id="eyeIconHide" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" hidden>
+                <path d="M17.94 17.94A10.94 10.94 0 0 1 12 19c-7 0-11-7-11-7a21.77 21.77 0 0 1 5.06-5.94"></path>
+                <path d="M9.9 4.24A10.94 10.94 0 0 1 12 4c7 0 11 7 11 7a21.8 21.8 0 0 1-3.16 4.19"></path>
+                <path d="M14.12 14.12a3 3 0 1 1-4.24-4.24"></path>
+                <line x1="1" y1="1" x2="23" y2="23"></line>
+              </svg>
+            </button>
+          </div>
+          <span id="passwordError" class="field-error" aria-live="polite"></span>
+        </div>
+
+        <!-- Remember Me -->
+        <div class="form-options">
+          <label class="checkbox-control" for="rememberMe">
+            <input id="rememberMe" name="rememberMe" type="checkbox">
+            <span>Remember me</span>
+          </label>
+          <span id="sessionHint" class="session-hint">Session only</span>
+        </div>
+
+        <!-- Primary Gold CTA -->
+        <button id="submitBtn" type="submit" class="btn btn-primary">
+          <span id="submitSpinner" class="btn-spinner" aria-hidden="true" hidden></span>
+          <span id="submitBtnText">Sign In to Flip7</span>
+        </button>
+
+        <!-- Anchor used to open html/home.html on successful login -->
+        <a id="homeRedirectLink" href="./home.html" class="btn btn-primary" hidden>
+          Continue to Home
+        </a>
+      </form>
+
+      <hr class="demo-divider">
+
+      <!-- Demo Account Quick-Fill Hint -->
+      <div class="demo-box" aria-label="Demo account credentials">
+        <div class="demo-box__info">
+          <span class="demo-box__tag">✨ Flip7 Bonus — Demo Player</span>
+          <span class="demo-box__creds">
+            User: <code>test</code> &middot; Pass: <code>test123</code>
+          </span>
+        </div>
+        <button id="fillDemoBtn" type="button" class="btn btn-sky">
+          Fill Demo
+        </button>
+      </div>
+    </section>
+
+    <footer class="page-footer">
+      Flip7 Card Game &middot; Client-Side Demo Auth
+    </footer>
+  </main>
+</body>
+</html>
