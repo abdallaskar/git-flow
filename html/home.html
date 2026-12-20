@@ -1,0 +1,111 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Flip7 Home</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Nunito:wght@700;800;900&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="../css/home.css">
+</head>
+<body>
+    <main class="app-shell">
+        <header class="topbar">
+            <a class="brand" href="#" aria-label="Flip7 home">
+                <span class="brand-card brand-card-one"></span>
+                <span class="brand-card brand-card-two"></span>
+                <span class="brand-card brand-card-three"></span>
+                <span class="brand-name">FLIP<span>7</span></span>
+            </a>
+
+            <button class="profile" type="button" aria-label="Open player profile">
+                <span class="avatar" aria-hidden="true">A</span>
+                <span class="profile-copy">
+                    <small>Welcome back</small>
+                    <strong>Alex</strong>
+                </span>
+                <span class="chevron" aria-hidden="true">&#8250;</span>
+            </button>
+        </header>
+
+        <section class="hero" aria-labelledby="hero-title">
+            <div class="hero-art" aria-hidden="true">
+                <span class="score-card card-left"><b>3</b></span>
+                <span class="score-card card-center"><b>7</b></span>
+                <span class="score-card card-right"><b>+2</b></span>
+            </div>
+
+            <div class="hero-copy">
+                <span class="eyebrow">Ready to play?</span>
+                <h1 id="hero-title">Deal the next<br><em>big move.</em></h1>
+                <p>Start a quick round or continue where your table left off.</p>
+            </div>
+
+            <button class="start-button" type="button" id="start-game">
+                <span class="play-icon" aria-hidden="true">&#9654;</span>
+                <span>Start a new game</span>
+                <span class="button-arrow" aria-hidden="true">&#8594;</span>
+            </button>
+        </section>
+
+        <section class="section-block" aria-labelledby="quick-title">
+            <div class="section-heading">
+                <span class="section-icon" aria-hidden="true">&#9733;</span>
+                <h2 id="quick-title">Quick actions</h2>
+            </div>
+
+            <div class="action-grid">
+                <button class="action-card action-gold" type="button">
+                    <span class="action-symbol" aria-hidden="true">+</span>
+                    <span class="action-copy">
+                        <strong>New game</strong>
+                        <small>Create a table</small>
+                    </span>
+                </button>
+                <button class="action-card action-teal" type="button">
+                    <span class="action-symbol action-symbol-link" aria-hidden="true">&#8623;</span>
+                    <span class="action-copy">
+                        <strong>Join game</strong>
+                        <small>Enter a game code</small>
+                    </span>
+                </button>
+            </div>
+        </section>
+
+        <section class="section-block" aria-labelledby="recent-title">
+            <div class="section-heading">
+                <span class="section-icon section-icon-coral" aria-hidden="true">&#8634;</span>
+                <h2 id="recent-title">Recent games</h2>
+                <button class="view-all" type="button">View all</button>
+            </div>
+
+            <div class="game-list">
+                <article class="game-card game-card-gold">
+                    <div class="rank-badge" aria-label="First place">1</div>
+                    <div class="game-info">
+                        <strong>Friday Night Flip</strong>
+                        <span>4 players &middot; Today, 8:42 PM</span>
+                    </div>
+                    <div class="game-score">
+                        <strong>218</strong>
+                        <span>points</span>
+                    </div>
+                </article>
+
+                <article class="game-card game-card-silver">
+                    <div class="rank-badge rank-silver" aria-label="Second place">2</div>
+                    <div class="game-info">
+                        <strong>Quick Table</strong>
+                        <span>3 players &middot; Yesterday</span>
+                    </div>
+                    <div class="game-score game-score-silver">
+                        <strong>175</strong>
+                        <span>points</span>
+                    </div>
+                </article>
+            </div>
+        </section>
+    </main>
+</body>
+</html>
