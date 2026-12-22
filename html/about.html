@@ -1,0 +1,251 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="A simple introduction to HTML elements and structure.">
+    <title>Learn HTML</title>
+    <style>
+        :root {
+            --navy: #18233a;
+            --orange: #e66a35;
+            --cream: #fffaf4;
+            --blue: #edf5ff;
+            --text: #283044;
+        }
+
+        * {
+            box-sizing: border-box;
+        }
+
+        body {
+            margin: 0;
+            font-family: Arial, sans-serif;
+            color: var(--text);
+            background: var(--cream);
+            line-height: 1.6;
+        }
+
+        header {
+            background: var(--navy);
+            color: white;
+        }
+
+        nav {
+            max-width: 1100px;
+            margin: auto;
+            padding: 18px 24px;
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+        }
+
+        .logo {
+            color: white;
+            font-size: 1.35rem;
+            font-weight: 700;
+            text-decoration: none;
+        }
+
+        nav ul {
+            display: flex;
+            gap: 24px;
+            list-style: none;
+            margin: 0;
+            padding: 0;
+        }
+
+        nav a {
+            color: white;
+            text-decoration: none;
+        }
+
+        nav a:hover {
+            color: #ffc59f;
+        }
+
+        .hero {
+            max-width: 1100px;
+            margin: auto;
+            padding: 74px 24px 82px;
+            display: grid;
+            grid-template-columns: 1.15fr 0.85fr;
+            align-items: center;
+            gap: 48px;
+        }
+
+        .hero h1 {
+            margin: 0 0 12px;
+            font-size: clamp(2.5rem, 7vw, 5.2rem);
+            line-height: 1;
+        }
+
+        .hero h1 span {
+            color: #ff9867;
+        }
+
+        .hero p {
+            max-width: 560px;
+            font-size: 1.12rem;
+        }
+
+        .button {
+            display: inline-block;
+            margin-top: 14px;
+            padding: 12px 22px;
+            border-radius: 6px;
+            background: var(--orange);
+            color: white;
+            font-weight: 700;
+            text-decoration: none;
+        }
+
+        .code-card {
+            border: 1px solid #ffffff35;
+            border-radius: 12px;
+            background: #0f1729;
+            box-shadow: 0 18px 40px #0004;
+            overflow: hidden;
+        }
+
+        .code-card-header {
+            padding: 10px 14px;
+            background: #25314a;
+            color: #dce7ff;
+        }
+
+        pre {
+            margin: 0;
+            padding: 24px;
+            overflow-x: auto;
+            color: #e7edf9;
+            font-size: 0.95rem;
+        }
+
+        main {
+            max-width: 1100px;
+            margin: auto;
+            padding: 64px 24px;
+        }
+
+        main h2 {
+            margin-top: 0;
+            color: var(--navy);
+            font-size: 2rem;
+        }
+
+        .cards {
+            display: grid;
+            grid-template-columns: repeat(3, 1fr);
+            gap: 20px;
+        }
+
+        .card {
+            padding: 26px;
+            border: 1px solid #dbe3ef;
+            border-radius: 10px;
+            background: white;
+        }
+
+        .card-number {
+            display: inline-grid;
+            width: 44px;
+            height: 44px;
+            place-items: center;
+            border-radius: 50%;
+            background: var(--blue);
+            color: #315d99;
+            font-weight: 700;
+        }
+
+        .card h3 {
+            margin-bottom: 8px;
+            color: var(--navy);
+        }
+
+        footer {
+            padding: 28px 24px;
+            background: var(--navy);
+            color: #dfe7f5;
+            text-align: center;
+        }
+
+        @media (max-width: 760px) {
+            nav ul {
+                display: none;
+            }
+
+            .hero {
+                grid-template-columns: 1fr;
+                padding-top: 48px;
+            }
+
+            .cards {
+                grid-template-columns: 1fr;
+            }
+        }
+    </style>
+</head>
+<body>
+    <header>
+        <nav aria-label="Main navigation">
+            <a class="logo" href="#">HTML Basics</a>
+            <ul>
+                <li><a href="#about">About</a></li>
+                <li><a href="#elements">Elements</a></li>
+                <li><a href="#structure">Structure</a></li>
+            </ul>
+        </nav>
+
+        <section class="hero" id="about">
+            <div>
+                <h1>Learn <span>HTML</span></h1>
+                <p>HTML gives every webpage its structure. It uses elements to organize headings, text, images, links, and interactive content.</p>
+                <a class="button" href="#elements">Explore the basics</a>
+            </div>
+
+            <div class="code-card" aria-label="HTML example">
+                <div class="code-card-header">example.html</div>
+                <pre><code>&lt;main&gt;
+  &lt;h1&gt;Hello, HTML!&lt;/h1&gt;
+  &lt;p&gt;This is a paragraph.&lt;/p&gt;
+&lt;/main&gt;</code></pre>
+            </div>
+        </section>
+    </header>
+
+    <main>
+        <section id="elements">
+            <h2>What makes up HTML?</h2>
+            <div class="cards">
+                <article class="card">
+                    <span class="card-number">01</span>
+                    <h3>Elements</h3>
+                    <p>An element is a piece of content marked by a start tag and usually an end tag.</p>
+                </article>
+
+                <article class="card">
+                    <span class="card-number">02</span>
+                    <h3>Attributes</h3>
+                    <p>Attributes add useful information, such as a link destination or image description.</p>
+                </article>
+
+                <article class="card">
+                    <span class="card-number">03</span>
+                    <h3>Structure</h3>
+                    <p>Semantic elements organize content and help browsers and assistive technology understand it.</p>
+                </article>
+            </div>
+        </section>
+
+        <section id="structure" aria-labelledby="structure-title">
+            <h2 id="structure-title">A simple page structure</h2>
+            <p>Every HTML page begins with a document type, followed by the <code>html</code>, <code>head</code>, and <code>body</code> elements.</p>
+        </section>
+    </main>
+
+    <footer>
+        <p>HTML &mdash; the foundation of every webpage.</p>
+    </footer>
+</body>
+</html>
