@@ -1,0 +1,201 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Flip7 Games</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Nunito:wght@700;800;900&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="../css/products.css">
+</head>
+<body>
+    <main class="shop-shell">
+        <header class="topbar">
+            <a class="brand" href="./home.html" aria-label="Flip7 home">
+                <span class="brand-card brand-card-one"></span>
+                <span class="brand-card brand-card-two"></span>
+                <span class="brand-card brand-card-three"></span>
+                <span class="brand-name">FLIP<span>7</span></span>
+            </a>
+
+            <nav class="main-nav" aria-label="Main navigation">
+                <a href="./home.html">Home</a>
+                <a class="active" href="./products.html">Games</a>
+                <a href="#">How to play</a>
+            </nav>
+
+            <button class="cart-button" type="button" aria-label="Shopping cart">
+                <span class="cart-icon" aria-hidden="true">&#128722;</span>
+                <span>Cart</span>
+                <strong id="cart-count">0</strong>
+            </button>
+        </header>
+
+        <section class="shop-hero">
+            <div class="hero-copy">
+                <span class="eyebrow">The Flip7 collection</span>
+                <h1>Pick your next<br><em>game night.</em></h1>
+                <p>Fast, colorful games made for friends, family, and every kind of table.</p>
+            </div>
+            <div class="hero-stack" aria-hidden="true">
+                <span class="mini-card mini-card-one"><b>7</b></span>
+                <span class="mini-card mini-card-two"><b>+2</b></span>
+                <span class="mini-card mini-card-three"><b>FLIP</b></span>
+            </div>
+        </section>
+
+        <section class="catalog" aria-labelledby="catalog-title">
+            <div class="catalog-heading">
+                <div>
+                    <span class="section-kicker">Shop games</span>
+                    <h2 id="catalog-title">Choose a deck</h2>
+                </div>
+                <div class="filters" aria-label="Filter games">
+                    <button class="filter active" type="button" data-filter="all">All</button>
+                    <button class="filter" type="button" data-filter="party">Party</button>
+                    <button class="filter" type="button" data-filter="family">Family</button>
+                    <button class="filter" type="button" data-filter="travel">Travel</button>
+                </div>
+            </div>
+
+            <div class="product-grid">
+                <article class="product-card" data-category="party">
+                    <div class="product-art art-teal">
+                        <span class="product-badge">Bestseller</span>
+                        <div class="deck deck-front"><span>7</span></div>
+                        <div class="deck deck-back"><span>FLIP</span></div>
+                    </div>
+                    <div class="product-info">
+                        <span class="category">Party game</span>
+                        <h3>Flip7 Classic</h3>
+                        <p>The original race to seven with surprise twists.</p>
+                        <div class="product-footer">
+                            <strong>$24.99</strong>
+                            <button class="add-button" type="button" data-product="Flip7 Classic">Add <span>+</span></button>
+                        </div>
+                    </div>
+                </article>
+
+                <article class="product-card" data-category="family">
+                    <div class="product-art art-gold">
+                        <span class="product-badge badge-warm">Family</span>
+                        <div class="deck deck-front deck-gold"><span>3</span></div>
+                        <div class="deck deck-back deck-gold-back"><span>JUNIOR</span></div>
+                    </div>
+                    <div class="product-info">
+                        <span class="category">Family game</span>
+                        <h3>Flip7 Junior</h3>
+                        <p>Silly, simple, and perfect for younger players.</p>
+                        <div class="product-footer">
+                            <strong>$19.99</strong>
+                            <button class="add-button" type="button" data-product="Flip7 Junior">Add <span>+</span></button>
+                        </div>
+                    </div>
+                </article>
+
+                <article class="product-card" data-category="travel">
+                    <div class="product-art art-coral">
+                        <span class="product-badge badge-coral">New</span>
+                        <div class="deck deck-front deck-coral"><span>BOOM</span></div>
+                        <div class="deck deck-back deck-coral-back"><span>7</span></div>
+                    </div>
+                    <div class="product-info">
+                        <span class="category">Travel game</span>
+                        <h3>Flip7 Go</h3>
+                        <p>A compact pocket edition for games on the go.</p>
+                        <div class="product-footer">
+                            <strong>$14.99</strong>
+                            <button class="add-button" type="button" data-product="Flip7 Go">Add <span>+</span></button>
+                        </div>
+                    </div>
+                </article>
+
+                <article class="product-card" data-category="party">
+                    <div class="product-art art-sky">
+                        <span class="product-badge badge-sky">Bonus pack</span>
+                        <div class="deck deck-front deck-sky"><span>+2</span></div>
+                        <div class="deck deck-back deck-sky-back"><span>7</span></div>
+                    </div>
+                    <div class="product-info">
+                        <span class="category">Expansion</span>
+                        <h3>Bonus Card Pack</h3>
+                        <p>Six fresh actions and 24 shiny challenge cards.</p>
+                        <div class="product-footer">
+                            <strong>$9.99</strong>
+                            <button class="add-button" type="button" data-product="Bonus Card Pack">Add <span>+</span></button>
+                        </div>
+                    </div>
+                </article>
+
+                <article class="product-card" data-category="family">
+                    <div class="product-art art-cream">
+                        <span class="product-badge">Co-op</span>
+                        <div class="deck deck-front deck-cream"><span>TEAM</span></div>
+                        <div class="deck deck-back deck-cream-back"><span>7</span></div>
+                    </div>
+                    <div class="product-info">
+                        <span class="category">Co-op game</span>
+                        <h3>Flip7 Together</h3>
+                        <p>Win as a team by building the perfect shared score.</p>
+                        <div class="product-footer">
+                            <strong>$29.99</strong>
+                            <button class="add-button" type="button" data-product="Flip7 Together">Add <span>+</span></button>
+                        </div>
+                    </div>
+                </article>
+
+                <article class="product-card" data-category="travel">
+                    <div class="product-art art-purple">
+                        <span class="product-badge badge-purple">Limited</span>
+                        <div class="deck deck-front deck-purple"><span>7</span></div>
+                        <div class="deck deck-back deck-purple-back"><span>NIGHT</span></div>
+                    </div>
+                    <div class="product-info">
+                        <span class="category">Special edition</span>
+                        <h3>Midnight Flip7</h3>
+                        <p>A glow-in-the-dark edition for late-night play.</p>
+                        <div class="product-footer">
+                            <strong>$34.99</strong>
+                            <button class="add-button" type="button" data-product="Midnight Flip7">Add <span>+</span></button>
+                        </div>
+                    </div>
+                </article>
+            </div>
+        </section>
+    </main>
+
+    <script>
+        const filterButtons = document.querySelectorAll('.filter');
+        const productCards = document.querySelectorAll('.product-card');
+        const cartCount = document.querySelector('#cart-count');
+        let count = 0;
+
+        filterButtons.forEach((button) => {
+            button.addEventListener('click', () => {
+                filterButtons.forEach((item) => item.classList.remove('active'));
+                button.classList.add('active');
+                const filter = button.dataset.filter;
+
+                productCards.forEach((card) => {
+                    card.hidden = filter !== 'all' && card.dataset.category !== filter;
+                });
+            });
+        });
+
+        document.querySelectorAll('.add-button').forEach((button) => {
+            button.addEventListener('click', () => {
+                count += 1;
+                cartCount.textContent = count;
+                button.classList.add('added');
+                button.innerHTML = 'Added <span>&#10003;</span>';
+
+                window.setTimeout(() => {
+                    button.classList.remove('added');
+                    button.innerHTML = 'Add <span>+</span>';
+                }, 1200);
+            });
+        });
+    </script>
+</body>
+</html>
